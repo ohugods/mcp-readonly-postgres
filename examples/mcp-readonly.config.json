@@ -1,0 +1,20 @@
+{
+  "statementTimeoutMs": 5000,
+  "datasets": [
+    {
+      "name": "orders",
+      "description": "One row per order. Totals in BRL.",
+      "source": "agent.orders_v",
+      "columns": {
+        "id": "order id",
+        "status": "paid | pending | refunded",
+        "total": "order total in BRL",
+        "created_at": "when the order was placed",
+        "customer_email": "buyer email (masked)"
+      },
+      "masked": { "customer_email": "email" },
+      "defaultOrder": { "column": "created_at", "direction": "desc" },
+      "maxRows": 100
+    }
+  ]
+}

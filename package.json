@@ -1,0 +1,47 @@
+{
+  "name": "mcp-readonly-postgres",
+  "version": "0.1.0",
+  "description": "A read-only MCP server that lets AI agents query PostgreSQL through an allowlist: no raw SQL, masked PII, row caps and READ ONLY transactions.",
+  "type": "module",
+  "bin": {
+    "mcp-readonly-postgres": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "postgres",
+    "ai-agents",
+    "claude",
+    "read-only"
+  ],
+  "author": "Hugo Dalmasio (https://dalmasio.dev)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ohugods/mcp-readonly-postgres"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
